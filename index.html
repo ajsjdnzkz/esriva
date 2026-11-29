@@ -14,7 +14,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Readex Pro",Tahoma,Arial,sans-serif;line-height:1.7}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px 16px;padding:18px 0}
 .logo{font-family:"Cinzel",Georgia,"Times New Roman",serif;font-weight:700;font-size:1.8rem;letter-spacing:.32em;color:var(--brand);direction:ltr;display:flex}
 .logo span{display:inline-block;opacity:0;transform:translateY(16px);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards,wave 6s ease-in-out infinite;animation-delay:calc(var(--i)*.14s),calc(1.6s + var(--i)*.18s)}
 @keyframes rise{to{opacity:1;transform:none}}
@@ -67,6 +67,7 @@ body.locked{overflow:hidden}
 .paycard h3{margin:10px 0 4px;font-size:1.05rem}
 .paycard p{margin:0;color:var(--muted);font-size:.9rem}
 .paycard .num{display:block;margin-top:8px;font-weight:700;direction:ltr;text-align:right;letter-spacing:.04em}
+@media (max-width:640px){header{flex-direction:column;justify-content:center;gap:8px;padding:14px 0 6px}.logo{font-size:1.55rem;letter-spacing:.24em;padding-inline-start:.24em}nav{display:flex;gap:24px;justify-content:center}nav a{margin:0}}
 .empty{grid-column:1/-1;color:var(--muted);text-align:center;padding:32px 0;margin:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
