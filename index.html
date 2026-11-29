@@ -76,7 +76,7 @@ footer{color:var(--muted);text-align:center;padding:16px 0 32px;font-size:.85rem
 <section class="contact" id="contact">
 <h2>بص الهدوم هتتغسل وتتنشر والريحة لسه قاعدة مكانها بتسلم عليك ف اشتري بقا  </h2>
 <p id="addr"></p><p id="hours"></p>
-<p style="margin-top:16px"><a class="btn" id="waMain" href="#" target="_blank" rel="noopener">كلمنا على واتساب</a></p>
+<p style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" id="waMain" href="#" target="_blank" rel="noopener">كلمنا على واتساب</a><a class="btn" id="igMain" href="#" target="_blank" rel="noopener">كلمني على إنستجرام</a></p>
 </section>
 <footer id="foot"></footer>
 </div>
@@ -87,6 +87,7 @@ var SHOP={
   tagline:"أهلاً بيك! إحنا هنا مش بنبيع برفانات، إحنا بنبيع أسباب تخلي الناس تبص وراها وهي ماشية",
   sub:" تشكيلة مختارة من العطور والزيوت العطرية، بتركيبات ثابتة ورائحة مميزة ثباته أقوى من ثباتك الانفعالي في أوقات الامتحانات .",
   whatsapp:"201090737556", // رقمك بصيغة دولية بدون + أو أصفار
+  instagram:"esraiva2", // اسم حساب إنستجرام بدون @
   address:"العنوان: محافظه الدقهليه - شربين",
   hours:"مواعيد العمل: يوميًا من 11 ص حتى 11 م",
   categories:["عطور رجالي","عطور نسائي","بخور","زيوت عطرية"],
@@ -111,6 +112,7 @@ var sn=$("shopName");sn.setAttribute("aria-label",SHOP.name);SHOP.name.split("")
 $("addr").textContent=SHOP.address;$("hours").textContent=SHOP.hours;
 $("foot").textContent="© "+new Date().getFullYear()+" "+SHOP.name;
 $("waMain").href=wa("السلام عليكم، عاوز أستفسر عن منتجاتكم");
+$("igMain").href="https://www.instagram.com/"+SHOP.instagram.replace(/^@/,"")+"/";
 var cats=["الكل"].concat(SHOP.categories);
 var cur="الكل";
 function render(){
